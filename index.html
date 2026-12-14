@@ -111,6 +111,21 @@ footer a{color:#E6E8EA}
 @media(max-width:860px){footer .wrap{grid-template-columns:1fr 1fr}}
 .wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .wa svg{width:30px;height:30px;fill:#fff}
+.pranchas{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pranchas figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:box-shadow .2s,transform .2s}
+.pranchas figure:hover{box-shadow:0 10px 24px rgba(30,35,40,.12);transform:translateY(-2px)}
+.pranchas a{display:block;aspect-ratio:1.414;background:#fff;cursor:zoom-in}
+.pranchas img{width:100%;height:100%;object-fit:contain}
+.pranchas figcaption{padding:10px 12px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:900px){.pranchas{grid-template-columns:repeat(2,1fr)}}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(20,22,25,.94);display:flex;align-items:center;justify-content:center;padding:20px}
+.lb[hidden]{display:none}
+.lb figure{margin:0;max-width:min(1400px,92vw);text-align:center}
+.lb img{max-width:100%;max-height:84vh;margin:0 auto;background:#fff;border-radius:6px}
+.lb figcaption{color:#eee;font-size:15px;margin-top:10px}
+.lb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:50%;width:48px;height:48px;font-size:30px;line-height:1;cursor:pointer}
+.lb button:hover{background:rgba(255,255,255,.25)}
+.lb-x{top:16px;right:16px}.lb-p{left:12px;top:50%}.lb-n{right:12px;top:50%}
 </style>
 </head>
 <body>
@@ -120,6 +135,7 @@ footer a{color:#E6E8EA}
 <nav class="links" aria-label="Principal">
 <a href="#solucoes">Soluções</a>
 <a href="#obras">Obras</a>
+<a href="#projetos">Projetos</a>
 <a href="#como">Como funciona</a>
 <a href="#laudos">Laudos</a>
 <a class="btn btn-acc" href="#contato">Pedir orçamento</a>
@@ -236,6 +252,61 @@ Enviar meu projeto pelo WhatsApp</a>
 </div>
 </div>
 </section>
+<section class="block" id="projetos">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">Projetos</p>
+<h2>O que sai do nosso escritório.</h2>
+<p>Pranchas reais de forma, armação e fundação: galpões, hospital, escolas, hangar, igreja e prédios comerciais. Toque numa prancha para ver em tamanho grande.</p>
+</div>
+<div class="pranchas">
+<figure><a href="pranchas/37_predio_comercial-estrutura_metalica_e_lajes_em_3d.jpg" data-i="0"><img loading="lazy" src="pranchas/mini/37_predio_comercial-estrutura_metalica_e_lajes_em_3d.jpg" alt="Prancha de projeto estrutural: Prédio comercial · estrutura metálica e lajes"></a><figcaption>Prédio comercial · estrutura metálica e lajes</figcaption></figure>
+<figure><a href="pranchas/38_predio_comercial-mezanino_com_lajes_alveolares_em_3d.jpg" data-i="1"><img loading="lazy" src="pranchas/mini/38_predio_comercial-mezanino_com_lajes_alveolares_em_3d.jpg" alt="Prancha de projeto estrutural: Prédio comercial · mezanino com lajes alveolares"></a><figcaption>Prédio comercial · mezanino com lajes alveolares</figcaption></figure>
+<figure><a href="pranchas/25_hangar-ferragem_das_sapatas_em_3d.jpg" data-i="2"><img loading="lazy" src="pranchas/mini/25_hangar-ferragem_das_sapatas_em_3d.jpg" alt="Prancha de projeto estrutural: Hangar · ferragem das sapatas em 3D"></a><figcaption>Hangar · ferragem das sapatas em 3D</figcaption></figure>
+<figure><a href="pranchas/22_hospital-braco_de_cobertura_forma_e_armacao_em_3d.jpg" data-i="3"><img loading="lazy" src="pranchas/mini/22_hospital-braco_de_cobertura_forma_e_armacao_em_3d.jpg" alt="Prancha de projeto estrutural: Hospital · braço de cobertura em 3D"></a><figcaption>Hospital · braço de cobertura em 3D</figcaption></figure>
+<figure><a href="pranchas/33_escola_sesi-controle_de_producao_em_3d.jpg" data-i="4"><img loading="lazy" src="pranchas/mini/33_escola_sesi-controle_de_producao_em_3d.jpg" alt="Prancha de projeto estrutural: Escola SESI · estrutura em 3D"></a><figcaption>Escola SESI · estrutura em 3D</figcaption></figure>
+<figure><a href="pranchas/21_escola_infantil-locacao_das_placas_em_3d.jpg" data-i="5"><img loading="lazy" src="pranchas/mini/21_escola_infantil-locacao_das_placas_em_3d.jpg" alt="Prancha de projeto estrutural: Escola infantil · placas de fechamento em 3D"></a><figcaption>Escola infantil · placas de fechamento em 3D</figcaption></figure>
+<figure><a href="pranchas/28_igreja-tercas_e_cobertura_em_3d.jpg" data-i="6"><img loading="lazy" src="pranchas/mini/28_igreja-tercas_e_cobertura_em_3d.jpg" alt="Prancha de projeto estrutural: Igreja · terças e cobertura em 3D"></a><figcaption>Igreja · terças e cobertura em 3D</figcaption></figure>
+<figure><a href="pranchas/24_hospital-contencao_do_deck_armacao_em_3d.jpg" data-i="7"><img loading="lazy" src="pranchas/mini/24_hospital-contencao_do_deck_armacao_em_3d.jpg" alt="Prancha de projeto estrutural: Hospital · contenção do deck em 3D"></a><figcaption>Hospital · contenção do deck em 3D</figcaption></figure>
+<figure><a href="pranchas/35_escola_sesi-vigas_do_elevador_em_3d.jpg" data-i="8"><img loading="lazy" src="pranchas/mini/35_escola_sesi-vigas_do_elevador_em_3d.jpg" alt="Prancha de projeto estrutural: Escola SESI · vigas do elevador em 3D"></a><figcaption>Escola SESI · vigas do elevador em 3D</figcaption></figure>
+<figure><a href="pranchas/18_academia-sapata_com_calice_forma_e_armacao.jpg" data-i="9"><img loading="lazy" src="pranchas/mini/18_academia-sapata_com_calice_forma_e_armacao.jpg" alt="Prancha de projeto estrutural: Academia · sapata com cálice"></a><figcaption>Academia · sapata com cálice</figcaption></figure>
+<figure><a href="pranchas/30_agencia_bancaria-emenda_de_pilar_30x60.jpg" data-i="10"><img loading="lazy" src="pranchas/mini/30_agencia_bancaria-emenda_de_pilar_30x60.jpg" alt="Prancha de projeto estrutural: Agência bancária · emenda de pilar 30x60"></a><figcaption>Agência bancária · emenda de pilar 30x60</figcaption></figure>
+<figure><a href="pranchas/16_academia-locacao_das_sapatas_e_pilares_com_isometricas.jpg" data-i="11"><img loading="lazy" src="pranchas/mini/16_academia-locacao_das_sapatas_e_pilares_com_isometricas.jpg" alt="Prancha de projeto estrutural: Academia · locação das sapatas e pilares"></a><figcaption>Academia · locação das sapatas e pilares</figcaption></figure>
+<figure><a href="pranchas/01_galpao_duplo-locacao_dos_pilares_e_cortes.jpg" data-i="12"><img loading="lazy" src="pranchas/mini/01_galpao_duplo-locacao_dos_pilares_e_cortes.jpg" alt="Prancha de projeto estrutural: Galpão duplo · locação dos pilares e cortes"></a><figcaption>Galpão duplo · locação dos pilares e cortes</figcaption></figure>
+<figure><a href="pranchas/02_galpao-pilar_com_console_forma_e_armacao.jpg" data-i="13"><img loading="lazy" src="pranchas/mini/02_galpao-pilar_com_console_forma_e_armacao.jpg" alt="Prancha de projeto estrutural: Galpão · pilar com console"></a><figcaption>Galpão · pilar com console</figcaption></figure>
+<figure><a href="pranchas/03_galpao-tesoura_de_concreto_forma_e_armacao.jpg" data-i="14"><img loading="lazy" src="pranchas/mini/03_galpao-tesoura_de_concreto_forma_e_armacao.jpg" alt="Prancha de projeto estrutural: Galpão · tesoura de concreto"></a><figcaption>Galpão · tesoura de concreto</figcaption></figure>
+<figure><a href="pranchas/04_galpao-braco_de_cobertura_forma_e_armacao.jpg" data-i="15"><img loading="lazy" src="pranchas/mini/04_galpao-braco_de_cobertura_forma_e_armacao.jpg" alt="Prancha de projeto estrutural: Galpão · braço de cobertura"></a><figcaption>Galpão · braço de cobertura</figcaption></figure>
+<figure><a href="pranchas/05_edificio_com_mezanino-cortes_e_sapatas.jpg" data-i="16"><img loading="lazy" src="pranchas/mini/05_edificio_com_mezanino-cortes_e_sapatas.jpg" alt="Prancha de projeto estrutural: Edifício com mezanino · cortes e sapatas"></a><figcaption>Edifício com mezanino · cortes e sapatas</figcaption></figure>
+<figure><a href="pranchas/06_galpao_com_mezanino-cortes_e_niveis.jpg" data-i="17"><img loading="lazy" src="pranchas/mini/06_galpao_com_mezanino-cortes_e_niveis.jpg" alt="Prancha de projeto estrutural: Galpão com mezanino · cortes e níveis"></a><figcaption>Galpão com mezanino · cortes e níveis</figcaption></figure>
+<figure><a href="pranchas/07_edificio_de_dois_pavimentos-locacao_das_vigas.jpg" data-i="18"><img loading="lazy" src="pranchas/mini/07_edificio_de_dois_pavimentos-locacao_das_vigas.jpg" alt="Prancha de projeto estrutural: Edifício de dois pavimentos · locação das vigas"></a><figcaption>Edifício de dois pavimentos · locação das vigas</figcaption></figure>
+<figure><a href="pranchas/08_fundacao-sapata_com_calice_forma_e_armacao.jpg" data-i="19"><img loading="lazy" src="pranchas/mini/08_fundacao-sapata_com_calice_forma_e_armacao.jpg" alt="Prancha de projeto estrutural: Fundação · sapata com cálice"></a><figcaption>Fundação · sapata com cálice</figcaption></figure>
+<figure><a href="pranchas/09_fundacao-sapata_com_calice_e_tabela_de_aco.jpg" data-i="20"><img loading="lazy" src="pranchas/mini/09_fundacao-sapata_com_calice_e_tabela_de_aco.jpg" alt="Prancha de projeto estrutural: Fundação · sapata com cálice e tabela de aço"></a><figcaption>Fundação · sapata com cálice e tabela de aço</figcaption></figure>
+<figure><a href="pranchas/10_pilar_de_mezanino_com_consoles-forma_e_armacao.jpg" data-i="21"><img loading="lazy" src="pranchas/mini/10_pilar_de_mezanino_com_consoles-forma_e_armacao.jpg" alt="Prancha de projeto estrutural: Pilar de mezanino com consoles"></a><figcaption>Pilar de mezanino com consoles</figcaption></figure>
+<figure><a href="pranchas/11_pilar_lateral_com_consoles-forma_e_armacao.jpg" data-i="22"><img loading="lazy" src="pranchas/mini/11_pilar_lateral_com_consoles-forma_e_armacao.jpg" alt="Prancha de projeto estrutural: Pilar lateral com consoles"></a><figcaption>Pilar lateral com consoles</figcaption></figure>
+<figure><a href="pranchas/12_viga_de_mezanino-forma_e_armacao.jpg" data-i="23"><img loading="lazy" src="pranchas/mini/12_viga_de_mezanino-forma_e_armacao.jpg" alt="Prancha de projeto estrutural: Viga de mezanino · forma e armação"></a><figcaption>Viga de mezanino · forma e armação</figcaption></figure>
+<figure><a href="pranchas/13_viga_com_aba-forma_e_armacao.jpg" data-i="24"><img loading="lazy" src="pranchas/mini/13_viga_com_aba-forma_e_armacao.jpg" alt="Prancha de projeto estrutural: Viga com aba · forma e armação"></a><figcaption>Viga com aba · forma e armação</figcaption></figure>
+<figure><a href="pranchas/14_laje_tt-forma_e_armacao.jpg" data-i="25"><img loading="lazy" src="pranchas/mini/14_laje_tt-forma_e_armacao.jpg" alt="Prancha de projeto estrutural: Laje TT · forma e armação"></a><figcaption>Laje TT · forma e armação</figcaption></figure>
+<figure><a href="pranchas/15_escada_pre-moldada-forma_e_armacao.jpg" data-i="26"><img loading="lazy" src="pranchas/mini/15_escada_pre-moldada-forma_e_armacao.jpg" alt="Prancha de projeto estrutural: Escada pré-moldada · forma e armação"></a><figcaption>Escada pré-moldada · forma e armação</figcaption></figure>
+<figure><a href="pranchas/17_academia-niveis_cortes_e_isometrica_do_galpao.jpg" data-i="27"><img loading="lazy" src="pranchas/mini/17_academia-niveis_cortes_e_isometrica_do_galpao.jpg" alt="Prancha de projeto estrutural: Academia · níveis, cortes e isométrica"></a><figcaption>Academia · níveis, cortes e isométrica</figcaption></figure>
+<figure><a href="pranchas/19_mercado_bh-pilar_de_12_m_com_consoles.jpg" data-i="28"><img loading="lazy" src="pranchas/mini/19_mercado_bh-pilar_de_12_m_com_consoles.jpg" alt="Prancha de projeto estrutural: Mercado em BH · pilar de 12 m com consoles"></a><figcaption>Mercado em BH · pilar de 12 m com consoles</figcaption></figure>
+<figure><a href="pranchas/20_escola_infantil-locacao_dos_pilares_e_isometricas.jpg" data-i="29"><img loading="lazy" src="pranchas/mini/20_escola_infantil-locacao_dos_pilares_e_isometricas.jpg" alt="Prancha de projeto estrutural: Escola infantil · locação dos pilares"></a><figcaption>Escola infantil · locação dos pilares</figcaption></figure>
+<figure><a href="pranchas/23_hospital-sapata_com_calice_e_relatorio_de_armaduras.jpg" data-i="30"><img loading="lazy" src="pranchas/mini/23_hospital-sapata_com_calice_e_relatorio_de_armaduras.jpg" alt="Prancha de projeto estrutural: Hospital · sapata com cálice e armaduras"></a><figcaption>Hospital · sapata com cálice e armaduras</figcaption></figure>
+<figure><a href="pranchas/26_hangar-sapata_com_calice_forma_e_ferragem.jpg" data-i="31"><img loading="lazy" src="pranchas/mini/26_hangar-sapata_com_calice_forma_e_ferragem.jpg" alt="Prancha de projeto estrutural: Hangar · sapata com cálice"></a><figcaption>Hangar · sapata com cálice</figcaption></figure>
+<figure><a href="pranchas/27_hangar-telhas_e_complementos_da_cobertura.jpg" data-i="32"><img loading="lazy" src="pranchas/mini/27_hangar-telhas_e_complementos_da_cobertura.jpg" alt="Prancha de projeto estrutural: Hangar · telhas e cobertura"></a><figcaption>Hangar · telhas e cobertura</figcaption></figure>
+<figure><a href="pranchas/29_igreja-locacao_das_placas_de_fechamento.jpg" data-i="33"><img loading="lazy" src="pranchas/mini/29_igreja-locacao_das_placas_de_fechamento.jpg" alt="Prancha de projeto estrutural: Igreja · placas de fechamento"></a><figcaption>Igreja · placas de fechamento</figcaption></figure>
+<figure><a href="pranchas/31_agencia_bancaria-locacao_das_estacas.jpg" data-i="34"><img loading="lazy" src="pranchas/mini/31_agencia_bancaria-locacao_das_estacas.jpg" alt="Prancha de projeto estrutural: Agência bancária · locação das estacas"></a><figcaption>Agência bancária · locação das estacas</figcaption></figure>
+<figure><a href="pranchas/32_agencia_bancaria-vigas_do_1o_andar_com_isometrica.jpg" data-i="35"><img loading="lazy" src="pranchas/mini/32_agencia_bancaria-vigas_do_1o_andar_com_isometrica.jpg" alt="Prancha de projeto estrutural: Agência bancária · vigas com isométrica"></a><figcaption>Agência bancária · vigas com isométrica</figcaption></figure>
+<figure><a href="pranchas/34_escola_sesi-escada_pre-moldada_forma_e_armacao.jpg" data-i="36"><img loading="lazy" src="pranchas/mini/34_escola_sesi-escada_pre-moldada_forma_e_armacao.jpg" alt="Prancha de projeto estrutural: Escola SESI · escada pré-moldada"></a><figcaption>Escola SESI · escada pré-moldada</figcaption></figure>
+<figure><a href="pranchas/36_escola_sesi-lajes_alveolares_paginacao.jpg" data-i="37"><img loading="lazy" src="pranchas/mini/36_escola_sesi-lajes_alveolares_paginacao.jpg" alt="Prancha de projeto estrutural: Escola SESI · paginação das lajes alveolares"></a><figcaption>Escola SESI · paginação das lajes alveolares</figcaption></figure>
+</div>
+</div>
+</section>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Prancha ampliada">
+<button class="lb-x" type="button" aria-label="Fechar">×</button>
+<button class="lb-p" type="button" aria-label="Anterior">‹</button>
+<figure><img alt=""><figcaption></figcaption></figure>
+<button class="lb-n" type="button" aria-label="Próxima">›</button>
+</div>
 <section class="block" id="como" style="background:#fff">
 <div class="wrap">
 <div class="head">
@@ -314,5 +385,14 @@ WhatsApp (51) 98346-3037</a>
 <a class="wa" href="https://wa.me/5551983463037?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20projeto%20estrutural." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
 <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.2-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.6S21.9 26 16 26zm5.9-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.2 1.4 3.4 2.4 3.6 5.8 5c.8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
 </a>
+<script>
+(function(){var l=[].slice.call(document.querySelectorAll('.pranchas a')),b=document.getElementById('lb'),im=b.querySelector('img'),cp=b.querySelector('figcaption'),k=0;
+function s(i){k=(i+l.length)%l.length;var a=l[k];im.src=a.getAttribute('href');im.alt=a.querySelector('img').alt;cp.textContent=a.parentNode.querySelector('figcaption').textContent;}
+l.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault();s(i);b.hidden=false;document.body.style.overflow='hidden';});});
+function c(){b.hidden=true;im.src='';document.body.style.overflow='';}
+b.querySelector('.lb-x').onclick=c;b.querySelector('.lb-p').onclick=function(){s(k-1)};b.querySelector('.lb-n').onclick=function(){s(k+1)};
+b.addEventListener('click',function(e){if(e.target===b)c();});
+document.addEventListener('keydown',function(e){if(b.hidden)return;if(e.key==='Escape')c();if(e.key==='ArrowLeft')s(k-1);if(e.key==='ArrowRight')s(k+1);});})();
+</script>
 </body>
 </html>
